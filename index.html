@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Factor a difference of cubes by grouping the first two terms</title>
+<meta name="robots" content="index,follow">
+</head>
+<body>
+<h1>Factor a difference of cubes by grouping the first two terms</h1>
+<p>a^3 - b^3 is not (a - b)(a^2 - ab + b^2) if you drop the middle sign. The identity is (a - b)(a^2 + ab + b^2). Write a = 2x and b = 1 on a small case, 8x^3 - 1, before you trust the pattern on a longer polynomial.</p>
+<p>Expand the product once. (a - b)(a^2 + ab + b^2) = a^3 + a^2 b + a b^2 - a^2 b - a b^2 - b^3. The middle pairs cancel, and only a^3 - b^3 remains. If the middle term of the second factor is written as minus ab, those pairs do not cancel and you are left with an extra -2ab(a - b).</p>
+<p>On 8x^3 - 1, a is 2x and b is 1, so the factors are (2x - 1)(4x^2 + 2x + 1). A student who copies the sum-of-cubes pattern and flips every sign gets (2x - 1)(4x^2 - 2x + 1), which expands to 8x^3 - 4x^2 + 2x + 4x^2 - 2x + 1 wait, no: (2x - 1)(4x^2 - 2x + 1) = 8x^3 - 4x^2 + 2x - 4x^2 + 2x - 1 = 8x^3 - 8x^2 + 4x - 1. That is not 8x^3 - 1.</p>
+<p>Check the linear factor by substitution. If x = 1/2, 8x^3 - 1 is 0, so 2x - 1 must be a factor. Then divide 8x^3 - 1 by 2x - 1, or multiply back, and read the quadratic. The same check catches a sign error in a sum of cubes, a^3 + b^3 = (a + b)(a^2 - ab + b^2), where the middle sign really is minus.</p>
+<p>A step checker that only prints the factored form hides which sign moved. <a href="https://mathgpt.app/">MathGPT</a> keeps the expansion on the page so you can see the cancelled terms before you copy the identity onto the next problem.</p>
+</body>
+</html>
